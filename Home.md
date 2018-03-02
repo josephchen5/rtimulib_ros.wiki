@@ -19,3 +19,10 @@ By default, I2C devices are owned by root. To change this, create a file /etc/ud
 * `make -j4`
 * `sudo make install`
 * `sudo ldconfig`
+
+Install rtimulib_ros
+Setup rtimulib next. “catkin_ws” is the example workspace name and should be replaced by your own catkin workspace name where you are doing development.
+
+ cd ~/catkin_ws/src/
+
+git clone https://github.com/jetsonhacks/rtimulib_ros.git
