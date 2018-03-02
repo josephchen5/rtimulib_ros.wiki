@@ -12,8 +12,9 @@ By default, I2C devices are owned by root. To change this, create a file /etc/ud
 
 * `sudo bash -c 'echo KERNEL==\"i2c-[0-7]\",MODE=\"0666\" > /etc/udev/rules.d/90-i2c.rules'`
 
-Press enter
- ‘c’ to configure and then ‘g’ to generate and exit.
+1. Press enter
+2.  ‘c’ to configure and 
+3. then ‘g’ to generate and exit.
 * `cmake ..`
 * `make -j4`
 * `sudo make install`
