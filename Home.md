@@ -1,5 +1,7 @@
 Welcome to the rtimulib_ros wiki!
+[參考jetsonhacks](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/)
 # Bosch IMU under ROS on NVIDIA Jetson TK2
-## First install ccmake,
+## First install ccmake,which will be used later to edit the cmake file.
 * `sudo apt-get install cmake-curses-gui`
-First install ccmake, wFirst install ccmake, w
+## Then get RTIMULib.
+
