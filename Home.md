@@ -1,7 +1,20 @@
 Welcome to the rtimulib_ros wiki!
+
 [參考jetsonhacks](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/)
 # Bosch IMU under ROS on NVIDIA Jetson TK2
 ## First install ccmake,which will be used later to edit the cmake file.
 * `sudo apt-get install cmake-curses-gui`
 ## Then get RTIMULib.
 
+* `git clone https://github.com/jetsonhacks/RTIMULib.git`
+
+By default, I2C devices are owned by root. To change this, create a file /etc/udev/rules.d/90-i2c.rules and add the line:KERNEL==”i2c-[0-7]”,MODE=”0666
+
+* `sudo bash -c 'echo KERNEL==\"i2c-[0-7]\",MODE=\"0666\" > /etc/udev/rules.d/90-i2c.rules'`
+
+Press enter
+ ‘c’ to configure and then ‘g’ to generate and exit.
+* `cmake ..`
+* `make -j4`
+* `sudo make install`
+* `sudo ldconfig`
