@@ -33,3 +33,4 @@ By default, I2C devices are owned by root. To change this, create a file /etc/ud
 * BNO055 I2C addresses 0x28
 * `sudo apt-get install libi2c-dev i2c-tools`
 * `sudo i2cdetect -y -r 1`
+![1](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-03%2010-44-12.png)
