@@ -26,3 +26,14 @@ Setup rtimulib next. “catkin_ws” is the example workspace name and should be
  cd ~/catkin_ws/src/
 
 git clone https://github.com/jetsonhacks/rtimulib_ros.git
+# NVIDIA Jetson TX2 J21 Header Pinout
+* BNO055 I2C addresses 0x28
+[參考jetsonhacks](http://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)
+wire the IMU header pins to the Jetson TX2 J21 connector as follows:
+
+sudo apt-get install libi2c-dev i2c-tools
+sudo i2cdetect -y -r 1
+GND J3A1-14 (-)
+Vin J3A1-16 (+)
+SCL J3A1-18 (C)
+SDA J3A1-20 (D)
