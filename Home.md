@@ -20,12 +20,9 @@ By default, I2C devices are owned by root. To change this, create a file /etc/ud
 * `sudo make install`
 * `sudo ldconfig`
 
-Install rtimulib_ros
-Setup rtimulib next. “catkin_ws” is the example workspace name and should be replaced by your own catkin workspace name where you are doing development.
-
- cd ~/catkin_ws/src/
-
-git clone https://github.com/jetsonhacks/rtimulib_ros.git
+## Install rtimulib_ros
+* `cd ~/catkin_ws/src/`
+* `git clone https://github.com/jetsonhacks/rtimulib_ros.git`
 # NVIDIA Jetson TX2 J21 Header Pinout
 [參考jetsonhacks](http://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)
 * wire the IMU header pins to the Jetson TX2 J21 connector as follows:
