@@ -33,13 +33,12 @@ By default, I2C devices are owned by root. To change this, create a file /etc/ud
 * `sudo apt-get install libi2c-dev i2c-tools`
 * `sudo i2cdetect -y -r 1`
 ![1](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-03%2010-44-12.png)
-## 設定~/catkin_ws/src/rtimulib_ros/config/RTIMULib.ini
-* 參數
-* # I2C Bus (between 0 and 7) 
-* I2CBus=1
+## 設定~/catkin_ws/src/rtimulib_ros/config/RTIMULib.ini 參數
+* I2C Bus (between 0 and 7) 
+* 設定 I2CBus=1
 * 因為 BNO055 I2C addresses 為 0x28
-* # I2C slave address (filled in automatically by auto discover) 
-* 所以 I2CSlaveAddress=40
+* I2C slave address (filled in automatically by auto discover) 
+* 所以設定 I2CSlaveAddress=40
 * `roslaunch rtimulib_ros rtimulib_ros.launch`
 ## 結果有問題，目前尚未找到答案
 ![2](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-03%2010-46-06.png)
