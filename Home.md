@@ -30,10 +30,10 @@ git clone https://github.com/jetsonhacks/rtimulib_ros.git
 [參考jetsonhacks](http://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)
 wire the IMU header pins to the Jetson TX2 J21 connector as follows:
 
-> GND J21-20  (GND)
-> Vin J21-17 (+3.3V)
-> SCL J21-5  (I2C_GP_DAT  General I2C #0 Data 3.3.V)
-> SDA J21-3  (I2C_GP_CLK  General I2C #0 Clock 3.3.V)
+* > GND J21-20  (GND)
+* > Vin J21-17 (+3.3V)
+* > SCL J21-5  (I2C_GP_DAT  General I2C #0 Data 3.3.V)
+* > SDA J21-3  (I2C_GP_CLK  General I2C #0 Clock 3.3.V)
 * BNO055 I2C addresses 0x28
 * `sudo apt-get install libi2c-dev i2c-tools`
 * `sudo i2cdetect -y -r 1`
