@@ -1,12 +1,17 @@
 Welcome to the rtimulib_ros wiki!
 
-# 1. Install Qt Creator on NVIDIA Jetson TX2
+# 1.0 Install Qt Creator on NVIDIA Jetson TX2
 [參考jetsonhacks](http://www.jetsonhacks.com/2017/01/31/install-qt-creator-nvidia-jetson-tx1/)
 ## Installation
 * `sudo apt-get install qt5-default qtcreator -y`
 
 ## Examples
 * `sudo apt-get install qt5-doc qt5-doc-html qtbase5-doc-html qtbase5-examples -y`
+
+# 1.1 IMU and PWM Driver over I2C for NVIDIA Jetson TX1
+[參考jetsonhacks](http://www.jetsonhacks.com/2016/01/11/imu-and-pwm-driver-over-i2c-for-nvidia-jetson-tx1/)
+
+
 
 # 2. Bosch IMU under ROS on NVIDIA Jetson TX2
 [參考jetsonhacks](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/)
