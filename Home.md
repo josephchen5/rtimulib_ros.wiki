@@ -15,6 +15,7 @@ Welcome to the rtimulib_ros wiki!
 
 # 1.1 IMU and PWM Driver over I2C for NVIDIA Jetson TX1
 [參考jetsonhacks](http://www.jetsonhacks.com/2016/01/11/imu-and-pwm-driver-over-i2c-for-nvidia-jetson-tx1/)
+![pin](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-29-21.png)
 
 * 執行檔位置 `/usr/local/bin`
 ![執行檔位置](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-21-19.png)
