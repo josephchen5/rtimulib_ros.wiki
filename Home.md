@@ -4,7 +4,12 @@ Welcome to the rtimulib_ros wiki!
 [參考jetsonhacks](http://www.jetsonhacks.com/2017/01/31/install-qt-creator-nvidia-jetson-tx1/)
 ## Installation
 * `sudo apt-get install qt5-default qtcreator -y`
-
+![1](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-09-41.png)
+![2](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-10-10.png)
+![3](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-10-53.png)
+![4](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-11-35.png)
+![5](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-12-56.png)
+![6](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-13-34.png)
 ## Examples
 * `sudo apt-get install qt5-doc qt5-doc-html qtbase5-doc-html qtbase5-examples -y`
 
