@@ -18,6 +18,8 @@ Welcome to the rtimulib_ros wiki!
 
 * 執行檔位置 `/usr/local/bin`
 ![執行檔位置](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-21-19.png)
+* ![執行畫面](https://github.com/josephchen5/rtimulib_ros/blob/master/image/Screenshot%20from%202018-03-18%2019-25-19.png)
+
 # 2. Bosch IMU under ROS on NVIDIA Jetson TX2
 [參考jetsonhacks](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/)
 ## First install ccmake,which will be used later to edit the cmake file.
